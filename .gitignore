@@ -1,0 +1,12 @@
+.venv/
+.env
+*.sqlite3
+__pycache__/
+node_modules/
+dist/
+media/
+.ruff_cache/
+staticfiles/
+*.log
+test-results/
+playwright-report/

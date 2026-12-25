@@ -1,0 +1,16 @@
+{
+  "name": "BuyNest – E-Commerce Management System",
+  "short_name": "BuyNest",
+  "description": "Shop Smart. Live Better.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0756f9",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/buynest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

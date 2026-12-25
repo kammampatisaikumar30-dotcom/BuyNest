@@ -1,0 +1,13 @@
+﻿services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-shopsphere}
+      POSTGRES_USER: ${PGUSER:-shopsphere}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Set PGPASSWORD in backend/.env first}
+    ports:
+      - "127.0.0.1:${PGPORT:-5432}:5432"
+    volumes:
+      - shopsphere_data:/var/lib/postgresql/data
+volumes:
+  shopsphere_data:
